@@ -1,0 +1,130 @@
+/* 全局 Design Tokens —— 颜色、圆角、间距、字号。
+   组件样式只用这里的变量，避免散落的色值和尺寸。 */
+
+:root {
+  /* 颜色：背景与表面 */
+  --color-bg-page: #f9fafb;
+  /* 页面底色：浅蓝到浅绿的轻微渐变 */
+  --color-bg-page-gradient: linear-gradient(
+    135deg,
+    rgb(240, 245, 255) 0%,
+    rgb(245, 248, 255) 50%,
+    rgb(240, 253, 244) 100%
+  );
+  --color-bg-surface: #ffffff;
+  --color-bg-subtle: #f3f4f6;
+  --color-bg-primary-subtle: #eef2ff;
+  /* 半透明白：章节卡片高亮时，知识点行叠在品牌浅底上 */
+  --color-bg-surface-translucent: rgba(255, 255, 255, 0.6);
+  --color-bg-player: #000000;
+  --color-overlay: rgba(17, 24, 39, 0.45);
+  /* 代码弹窗：暗色编辑器 */
+  --color-bg-code: #111827;
+  --color-bg-code-bar: #0b1220;
+  --color-bg-code-hover: rgba(255, 255, 255, 0.08);
+  --color-text-code: #e5e7eb;
+  --color-text-code-muted: #6b7280;
+  /* 代码高亮 token 配色 */
+  --color-code-keyword: #ff7b72;
+  --color-code-string: #a5d6ff;
+  --color-code-number: #79c0ff;
+  --color-code-function: #d2a8ff;
+  --color-code-tag: #7ee787;
+
+  /* 颜色：描边 */
+  --color-border: #e5e7eb;
+  --color-border-strong: #d1d5db;
+  --color-border-subtle: #ececec;
+  --color-border-primary-subtle: #c7d2fe;
+  --color-border-code: #1f2937;
+
+  /* 颜色：文字 */
+  --color-text-primary: #111827;
+  --color-text-heading: #1f2937;
+  --color-text-secondary: #6b7280;
+  --color-text-tertiary: #9ca3af;
+  --color-text-label: #374151;
+  --color-text-inverse: #ffffff;
+  /* 顶栏文字链接 */
+  --color-link: #1366ec;
+
+  /* 颜色：品牌标识（顶栏） */
+  --color-brand-aliyun: #ff6a00;
+  --color-ai-badge: #7762f2;
+
+  /* 颜色：主题与语义 */
+  --color-primary: #3775ff;
+  --color-primary-hover: #2f66e0;
+  --color-accent-success: #2ac59a;
+  --color-accent-warning: #f6aa36;
+  --color-danger: #cb2634;
+
+  /* 颜色：分类圆点（AI 解析卡片），超过 7 个从头轮换 */
+  --color-dot-1: #3775ff;
+  --color-dot-2: #2ac59a;
+  --color-dot-3: #f6aa36;
+  --color-dot-4: #8b5cf6;
+  --color-dot-5: #06b6d4;
+  --color-dot-6: #ec4899;
+  --color-dot-7: #cb2634;
+
+  /* 字体 */
+  --font-family-base: 'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, 'Segoe UI',
+    Arial, sans-serif;
+  --font-family-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;
+  --font-size-2xs: 11px;
+  --font-size-xs: 12px;
+  --font-size-sm: 14px;
+  --font-size-md: 16px;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --line-height-xs: 18px;
+  --line-height-sm: 21px;
+  --line-height-md: 22px;
+  --line-height-lg: 24px;
+  --line-height-control: 20px;
+
+  /* 圆角 */
+  --radius-panel: 14px;
+  --radius-item: 12px;
+  --radius-control: 8px;
+  --radius-chip: 6px;
+
+  /* 尺寸：组件里反复出现的结构尺寸，避免在样式里散落字面量 */
+  --size-chapter-thumb-width: 100px;
+  --size-chapter-point-height: 32px;
+  --size-tab-indicator-width: 18px;
+  --size-tab-indicator-height: 3px;
+
+  /* 间距 */
+  --space-1: 4px;
+  --space-2: 6px;
+  --space-3: 8px;
+  --space-4: 10px;
+  --space-5: 12px;
+  --space-6: 16px;
+  --space-7: 20px;
+  --space-8: 24px;
+  --space-9: 32px;
+
+  /* 布局 */
+  /* 内容上限：大于 1440 时左侧播放区继续变宽，右侧栏保持 380 */
+  --layout-content-max-width: 1920px;
+  --layout-sidebar-width: 380px;
+  --layout-nav-height: 52px;
+  --layout-gap: 16px;
+  --layout-page-top: 16px;
+  --layout-page-left: 20px;
+  --layout-page-right: 16px;
+  --layout-page-bottom: 44px;
+  --player-aspect-ratio: 16 / 9;
+
+  /* 动效 */
+  --transition-fast: 120ms ease;
+
+  /* 阴影 */
+  --shadow-dialog: 0 24px 64px rgba(17, 24, 39, 0.18);
+  --shadow-card-hover: 0 2px 8px rgba(17, 24, 39, 0.06);
+}
